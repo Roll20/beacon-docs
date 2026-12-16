@@ -12,3 +12,8 @@ a.CTAbutton {
 #searchToggleDesktop, #searchToggleMobile, button[data-bs-target="#offcanvasNavMain"] {
     display: none !important;
 }
+
+.callout.callout-warning {
+    --callout-bg: #dfdf0045;
+    --callout-border: #ffff00;
+}
